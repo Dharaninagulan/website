@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeeviga Foodie - Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body{
+            font-family:Poppins,sans-serif;
+            background:#fff5f5;
+            margin:0;
+        }
+
+        .container{
+            width:90%;
+            max-width:900px;
+            margin:120px auto;
+            background:#fff;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,.15);
+        }
+
+        h1{
+            text-align:center;
+            color:#d62828;
+            margin-bottom:30px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+
+        table th,
+        table td{
+            border:1px solid #ddd;
+            padding:15px;
+            text-align:center;
+        }
+
+        table th{
+            background:#d62828;
+            color:#fff;
+        }
+
+        .total{
+            text-align:right;
+            font-size:22px;
+            margin-top:20px;
+            font-weight:bold;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:30px;
+            padding:12px 25px;
+            background:#d62828;
+            color:#fff;
+            text-decoration:none;
+            border-radius:30px;
+        }
+
+        .btn:hover{
+            background:#ff3b3b;
+        }
+
+        .center{
+            text-align:center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🛒 Your Cart</h1>
+
+    <table>
+        <tr>
+            <th>Food Item</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Burger</td>
+            <td>1</td>
+            <td>₹199</td>
+        </tr>
+
+        <tr>
+            <td>Pizza</td>
+            <td>1</td>
+            <td>₹299</td>
+        </tr>
+    </table>
+
+    <div class="total">
+        Total : ₹498
+    </div>
+
+    <div class="center">
+        <a href="orders.html" class="btn">Continue Shopping</a>
+        <a href="index.html" class="btn">Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>
